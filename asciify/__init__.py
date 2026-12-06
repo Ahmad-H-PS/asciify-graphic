@@ -18,7 +18,7 @@ from .downloader import (
 from .storage import get_asciify_export_dir, resolve_output_path
 
 
-__version__ = "1.2.0"
+__version__ = "1.2.1"
 
 
 def convert_image(
