@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [
-    { name = "asciify developers" }
+    { name = "Ahmad Hazem Al-Damisi" }
 ]
 keywords = ["ascii", "ascii-art", "video-to-ascii", "image-to-ascii", "animation", "terminal"]
 classifiers = [
@@ -38,6 +38,10 @@ dependencies = [
 [project.scripts]
 asciify = "asciify.cli:main"
 asciify-graphic = "asciify.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Ahmad-H-PS/asciify-graphic"
+Issues = "https://github.com/Ahmad-H-PS/asciify-graphic/issues"
 
 [tool.setuptools.packages.find]
 where = ["."]
