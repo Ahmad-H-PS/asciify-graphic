@@ -5,6 +5,7 @@
 [![CI](https://github.com/Ahmad-H-PS/asciify-graphic/actions/workflows/ci.yml/badge.svg)](https://github.com/Ahmad-H-PS/asciify-graphic/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![PyPI](https://img.shields.io/pypi/v/asciify-graphic.svg)](https://pypi.org/project/asciify-graphic/)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Ahmad-H-PS/asciify-graphic/main/examples/flower_blooming.gif" alt="ASCII version of a blooming flower animation" width="600">
@@ -51,7 +52,30 @@
 
 ## 🚀 Installation
 
-Clone the repository and install with `pip`:
+Install from [PyPI](https://pypi.org/project/asciify-graphic/):
+
+```bash
+pip install asciify-graphic
+```
+
+This installs the `asciify` command (and its alias `asciify-graphic`). Requires Python 3.10+. You import it as `asciify` in Python code.
+
+Check that it works:
+
+```bash
+asciify --version
+asciify charsets
+```
+
+To upgrade later:
+
+```bash
+pip install --upgrade asciify-graphic
+```
+
+### Install from source
+
+To try the latest unreleased changes or contribute:
 
 ```bash
 git clone https://github.com/Ahmad-H-PS/asciify-graphic.git
@@ -60,8 +84,6 @@ pip install -e .
 ```
 
 All video encoding and decoding dependencies (including FFmpeg) are bundled self-contained via `imageio-ffmpeg` and `opencv-python-headless`.
-
----
 
 ## 💻 CLI Usage
 
