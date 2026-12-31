@@ -74,6 +74,22 @@ def test_convert_color_modes():
     assert np.all(frame_matrix.colors[:, :, 1] > 0)
 
 
+def test_convert_rgba_composites_transparency_over_configured_background():
+    img = Image.new("RGBA", (2, 1))
+    img.putdata([(200, 50, 25, 0), (200, 50, 25, 255)])
+    cfg = AsciiConfig(
+        width=2,
+        height=1,
+        color_mode="color",
+        bg_color=(10, 20, 30),
+    )
+
+    frame = AsciiConverter(cfg).convert_image(img)
+
+    np.testing.assert_array_equal(frame.colors[0, 0], (10, 20, 30))
+    np.testing.assert_array_equal(frame.colors[0, 1], (200, 50, 25))
+
+
 def test_convert_edge_detect():
     arr = np.zeros((60, 60, 3), dtype=np.uint8)
     arr[20:40, 20:40] = 255
